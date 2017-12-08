@@ -15,6 +15,7 @@ Intellisense for Jasmine:
 
 `npm install -g typescript`
 
+ `npm install typings --global`
 
 Use Typings to install type definitions for jasmine.
 
