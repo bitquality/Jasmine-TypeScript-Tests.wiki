@@ -363,3 +363,4 @@ Add `karma.ps1` file to project root structure and add below content.
 
 `Start-Process "chrome" -Argument ".\_reports\html-results.html"`
 
+The above PowerShell script forks two child processes: 1) opening a new PowerShell window, runs karma with the configuration file we created above; and, 2) opens a window in the Chrome browser to view the test results. (NOTE: you could also specify firefox instead of chrome if you prefer the FireFox browser.)  The html-results.html file is set to auto refresh every second unless you disable the refresh on the page.
