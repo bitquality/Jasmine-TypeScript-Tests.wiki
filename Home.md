@@ -430,7 +430,7 @@ You can use a task runner such as Gulp, which integrates nicely with VS Code, to
 
 install gulp and browser-sync locally.
 
- npm install -g browser-sync
+` npm install -g browser-sync`
 
 `npm install --save-dev gulp browser-sync`
 
