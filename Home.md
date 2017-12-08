@@ -131,20 +131,20 @@ This will install the Karma dependency and add it to the package.json file for y
 
 Until this point the package.json will look like below:
 
-{
-  "name": "jasminedemo",
-  "version": "1.0.0",
-  "description": "my first jasmine demo project",
-  "main": "false",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Gopi Krishna Mullapudi",
-  "license": "ISC",
-  "devDependencies": {
-    "karma": "^1.7.1"
-  }
-}
+`{`
+  `"name": "jasminedemo",`
+  `"version": "1.0.0",`
+  `"description": "my first jasmine demo project",`
+  `"main": "false",`
+  `"scripts": {`
+    `"test": "echo \"Error: no test specified\" && exit 1"`
+  `},`
+  `"author": "Gopi Krishna Mullapudi",`
+  `"license": "ISC",`
+  `"devDependencies": {`
+    `"karma": "^1.7.1"`
+  `}`
+`}`
 
 **Run Test:**
 
