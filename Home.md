@@ -214,3 +214,10 @@ Once you’ve added all of the dependencies, your package.json file, should look
 
 If you choose to add the above dependencies information to package.json then make sure you run npm install to download them.
 
+**Karma Configuration**:
+
+Open terminal window and Navigate project/folder (could be a separate test project if you have a much larger solution containing multiple projects; or, it could be the folder of the application itself).  Just get to the folder where you ran the `npm init` command.
+
+Once you are there, type the following:
+
+`.\node_modules\.bin\karma init karma.conf.js`
