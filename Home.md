@@ -216,8 +216,19 @@ If you choose to add the above dependencies information to package.json then mak
 
 **Karma Configuration**:
 
+Option 1:Local Installation
+
 Open terminal window and Navigate project/folder (could be a separate test project if you have a much larger solution containing multiple projects; or, it could be the folder of the application itself).  Just get to the folder where you ran the `npm init` command.
 
 Once you are there, type the following:
 
 `.\node_modules\.bin\karma init karma.conf.js`
+
+Option 2 : Global Installation:
+
+This is the recommended way. It will install Karma into your global node_modules directory and create a symlink to its binary.
+
+$ npm install -g karma
+
+# Start Karma
+$ karma start
