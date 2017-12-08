@@ -364,3 +364,25 @@ Add `karma.ps1` file to project root structure and add below content.
 `Start-Process "chrome" -Argument ".\_reports\html-results.html"`
 
 The above PowerShell script forks two child processes: 1) opening a new PowerShell window, runs karma with the configuration file we created above; and, 2) opens a window in the Chrome browser to view the test results. (NOTE: you could also specify firefox instead of chrome if you prefer the FireFox browser.)  The html-results.html file is set to auto refresh every second unless you disable the refresh on the page.
+
+
+**Configure VS Code task runner**:
+
+Within VS Code, `type Ctrl+P`.
+
+In the little dropdown that appears at the top of the page, simply type in the greater than sign: `>`
+
+This will display a set of commands.
+
+After the greater than sign (without a space in between), begin typing: `tasks`
+
+One of the options that appears is `“Tasks: Configure Task Runner”`
+
+Choose this option
+
+VS Code will then add a new directory to your project .vscode with a new file tasks.json.  This file will then be automatically opened on your screen.  You will see a bunch of sample tasks listed (mostly commented out).
+
+Feel free to comment out the remainder of the file or delete everything in the file.
+
+Then add the following:
+
