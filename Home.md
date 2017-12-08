@@ -80,3 +80,19 @@ Name it as greeter.spec.ts:
        `});`
 
    `});`
+
+
+Add a SpecRunner.html file:
+
+`<!-- include source files here... -->`
+
+`<script src="greeter.js"></script>`
+
+
+`<!-- include spec files here... -->`
+
+`<script src="greeter.spec.js"></script>`
+
+**Run Test:**
+
+Open SpecRunner.html file in browser.
