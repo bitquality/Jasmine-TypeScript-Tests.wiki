@@ -357,5 +357,5 @@ Create a file called `gulpfile.js` in the same folder as your karma.conf.js and 
 
 **`Karma PowerShell Script`**:
 
-Add karma.ps1 file to project root structure.
+Add `karma.ps1` file to project root structure and add below content.
 
