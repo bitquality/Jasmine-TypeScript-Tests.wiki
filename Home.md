@@ -422,3 +422,31 @@ Then add the following:
 `}`
 
 This basically configures two types of tasks: 1) build task; and, 2) test task.  The build task runs the “server” task in your gulp file, while the test task runs your “karma” task in your gulp file.
+
+
+**Running Tests Automatically**:
+
+You can use a task runner such as Gulp, which integrates nicely with VS Code, together wish an http server such as BrowserSync.
+
+install gulp and browser-sync locally.
+
+`npm install --save-dev gulp browser-sync`
+
+Next, add a gulpfile.js file to the project, in which you’ll define tasks for compiling TypeScript to JavaScript, as well as watching TypeScript files and recompiling them when there are changes.
+
+`var gulp = require('gulp');`
+`var exec = require('child_process').exec;`
+`var browserSync = require('browser-sync');`
+ 
+`gulp.task('compile', function () {`
+    `exec('rm -rf dist && tsc -p src');`
+`});`
+ 
+`gulp.task('watch', ['compile'], function () {`
+    `return gulp.watch('./src/**/*.ts', ['compile']);`
+`});`
+
+To run either the compile or watch tasks, we can execute them from a Terminal or Command Prompt.  (You can also run tasks in VS Code by pressing Cmd+P, typing “task ” [no quotes] and entering the task name).
+
+`gulp watch`
+
