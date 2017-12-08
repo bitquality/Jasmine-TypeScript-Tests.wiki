@@ -94,7 +94,15 @@ Add a SpecRunner.html file:
 `<script src="greeter.spec.js"></script>`
 
 
+**`Initialize node.js within your project`**:
+
+You’ll need to initialize node.js within your project.  Head over to your project’s main directory and type the following:
+
+`npm init`
+
+“npm” is the command for Node.js’s package manager.  By issuing this command you will be adding the Node.js configuration file package.json to your project.
 
 **Run Test:**
 
 Open SpecRunner.html file in browser.
+
