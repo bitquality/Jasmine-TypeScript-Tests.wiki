@@ -10,13 +10,12 @@ Install jasmine core:
 
 `npm install --save-dev jasmine-core`
 
-`npm install --save-dev @types/jasmine`
 
 Intellisense for Jasmine:
 
 `npm install -g typescript`
 
- `npm install typings --global`
+`npm install --save-dev @types/jasmine`
 
 Use Typings to install type definitions for jasmine.
 
