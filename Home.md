@@ -340,4 +340,17 @@ Make sure you’ve added or modified the following 3 JSON object properties in t
 
 **Gulp configuration:**
 
-create the Gulp configuration that will actually run Karma for us.
+Create the Gulp configuration that will actually run Karma for us.
+
+Create a file called `gulpfile.js` in the same folder as your karma.conf.js and node_modules assets.  This file will configure tasks for gulp to run.  Add the following lines to your gulpfile.js:
+
+   'use strict';
+
+    var gulp = require('gulp'),
+    shell = require('gulp-shell');
+
+    gulp.task('server', ['node', 'karma']);
+
+    gulp.task('node', shell.task('node app.js'));
+    gulp.task('karma', shell.task('powershell -Command "./karma.ps1"'));
+
