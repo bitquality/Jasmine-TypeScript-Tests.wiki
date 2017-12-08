@@ -171,3 +171,46 @@ Once you start adding dependencies in your project, Node.js will create a node_m
 
 Open SpecRunner.html file in browser.
 
+**`Jasmine few more dependencies`**:
+
+**gulp (3.9.0)** – our Task Runner.  Gulp is very simply to a batch file, but offers the ability to define specific tasks.  These tasks can run pre-build, post-build, or simultaneously while debugging our application.
+
+**gulp-shell (0.5.1)** – allows Gulp to run shell commands
+
+**jasmine-core (2.4.1)** – the core libraries for Jasmine, our unit testing framework
+
+**karma (0.13.15)** – installed above.  Is executed by our task runner and is the execution environment for Jasmine and reporting
+
+**karma-jasmine (0.3.6)** – the plugin for “hooking up” Karma and Jasmine
+
+**phantomjs (1.9.19)** – a “headless” browser.  Unlike trying to use Chrome, Firefox, Safari or the like for running our tests, PhantomJS is a lightweight browser that is platform agnostic.  PhantomJS will be the browser that Jasmine uses to test our application.
+
+**karma-phantomjs-launcher (0.2.1)** – the plugin for integrating Karma and PhantomJS
+
+**karma-html-detailed-reporter (1.1.8)** – a plugin for Karma that is used by Jasmine to output test results to an html file creating a reporting dashboard.
+
+Once you’ve added all of the dependencies, your package.json file, should look like the following:
+
+  `"devDependencies": {`
+
+    `"gulp": "^3.9.0",`
+
+    `"gulp-shell": "^0.5.1",`
+
+    `"jasmine-core": "^2.4.1",`
+
+    `"karma": "^0.13.15",`
+
+    `"karma-jasmine": "^0.3.6",`
+
+    `"karma-phantomjs-launcher": "^0.2.1",`
+
+    `"karma-html-detailed-reporter": "^1.1.8",`
+
+    `"phantomjs": "^1.9.19"`
+
+  `}`
+
+
+If you choose to add the above dependencies information to package.json then make sure you run npm install to download them.
+
