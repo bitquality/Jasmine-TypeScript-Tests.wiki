@@ -354,3 +354,7 @@ Create a file called `gulpfile.js` in the same folder as your karma.conf.js and 
     gulp.task('node', shell.task('node app.js'));
     gulp.task('karma', shell.task('powershell -Command "./karma.ps1"'));
 
+
+**`Karma PowerShell Script`**:
+
+karma.ps1 
