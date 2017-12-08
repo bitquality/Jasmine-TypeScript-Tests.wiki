@@ -10,7 +10,7 @@ Install jasmine core:
 
 `npm install --save-dev jasmine-core`
 
-**npm install --save-dev @types/jasmine**
+`npm install --save-dev @types/jasmine`
 
 Intellisense for Jasmine:
 
