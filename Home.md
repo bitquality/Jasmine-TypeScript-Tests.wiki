@@ -121,8 +121,13 @@ npm install
 
 Option 2:
 
-Open your package.json file in Visual Studio Code.Inside the “devDependencies” object, add the above code
-Save the file.
+Open your command prompt and go to your project’s home directory
+Type the following at the command prompt:
+
+`npm install karma --save-dev`
+
+
+This will install the Karma dependency and add it to the package.json file for you.
 
 
 **Run Test:**
