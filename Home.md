@@ -430,6 +430,8 @@ You can use a task runner such as Gulp, which integrates nicely with VS Code, to
 
 install gulp and browser-sync locally.
 
+ npm install -g browser-sync
+
 `npm install --save-dev gulp browser-sync`
 
 Next, add a gulpfile.js file to the project, in which you’ll define tasks for compiling TypeScript to JavaScript, as well as watching TypeScript files and recompiling them when there are changes.
