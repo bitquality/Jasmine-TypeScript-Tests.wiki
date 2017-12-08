@@ -230,9 +230,9 @@ This is the recommended way. It will install Karma into your global node_modules
 
 $ npm install -g karma
 
-type the following after you install karma
+type the following if you have karma installed globally from above step.
 
-`.\node_modules\.bin\karma init karma.conf.js`
+`karma init karma.conf.js`
 
 
 After answering all the questions, you will have a newly created karma.conf.js file in your project’s directory as shown in the following.
@@ -308,3 +308,29 @@ After answering all the questions, you will have a newly created karma.conf.js f
 `}`
   
 
+We’ll need to make a few more tweaks.  So, open the karma.conf.js file in Visual Studio or VS Code for editing.  We will need to modify/add 3 sections.
+
+We will need to tell Karma to use the PhantomJS launcher plugin (and/or Chrome/Firefox plugin, if you choose) and the Html-Detailed-Reporter plugin.
+
+We need to tell Karma to use the Html-Detailed-Reporter plugin for reporting.
+
+We need to configure the Html-Detailed-Reporter.
+
+Make sure you’ve added or modified the following 3 JSON object properties in the file:
+
+`// 'progress' is added by default`
+`// add 'htmlDetailed'`
+`reporters: ['progress', 'htmlDetailed'],`
+
+
+`// notify karma of the available plugins`
+`plugins: [			   `
+  `'karma-jasmine',`
+  `'karma-phantomjs-launcher',`
+  `'karma-html-detailed-reporter'`
+`],`
+
+`// configure the HTML-Detailed-Reporter to put all results in one file    `
+`htmlDetailed: {`
+    `splitResults: false`
+`}`
