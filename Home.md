@@ -117,7 +117,9 @@ Save the file.
 
 In your command prompt at your project’s home directory, type the following:
 
-npm install
+`npm install`
+
+`npm install `will download all of the files (and versions) listed in the devDependencies section.
 
 Option 2:
 
