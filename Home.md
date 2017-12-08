@@ -24,3 +24,59 @@ Use Typings to install type definitions for jasmine.
 
 ## **Quick Demo**:
 
+Add a simple class using TypeScript language and name it as greeter.ts
+
+`namespace HelloTypeScript {`
+
+    `export class Greeter {`
+
+        `constructor(public message: string) {`
+ 
+        `}`
+
+        `greet(): string {`
+
+            `return "Hello " + this.message;`
+
+        `}`
+
+    `}`
+
+`}`
+
+
+Add a spec file:
+Name it as greeter.spec.ts:
+
+`describe("Greeter", () => {`
+    
+
+       `describe("greet", () => {`
+
+    
+
+           `it("returns Hello World", () => {`
+
+    
+
+               `// Arrange`
+
+               `let greeter = new HelloTypeScript.Greeter("World");`
+
+    
+
+               `// Act`
+
+               `let result = greeter.greet();`
+
+    
+
+               `// Assert`
+
+               `expect(result).toEqual("Hello World");`
+
+           `});`
+
+       `});`
+
+   `});`
