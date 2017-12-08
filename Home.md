@@ -323,6 +323,7 @@ Make sure you’ve added or modified the following 3 JSON object properties in t
 `reporters: ['progress', 'htmlDetailed'],`
 
 
+
 `// notify karma of the available plugins`
 `plugins: [			   `
   `'karma-jasmine',`
@@ -330,7 +331,13 @@ Make sure you’ve added or modified the following 3 JSON object properties in t
   `'karma-html-detailed-reporter'`
 `],`
 
+
+
 `// configure the HTML-Detailed-Reporter to put all results in one file    `
 `htmlDetailed: {`
     `splitResults: false`
 `}`
+
+**Gulp configuration:**
+
+create the Gulp configuration that will actually run Karma for us.
