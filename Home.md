@@ -386,3 +386,4 @@ Feel free to comment out the remainder of the file or delete everything in the f
 
 Then add the following:
 
+This basically configures two types of tasks: 1) build task; and, 2) test task.  The build task runs the “server” task in your gulp file, while the test task runs your “karma” task in your gulp file.
