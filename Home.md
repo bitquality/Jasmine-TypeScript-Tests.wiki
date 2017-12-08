@@ -102,6 +102,29 @@ You’ll need to initialize node.js within your project.  Head over to your proj
 
 “npm” is the command for Node.js’s package manager.  By issuing this command you will be adding the Node.js configuration file package.json to your project.
 
+## **Adding devDependencies**:
+
+In Visual Studio code we can do this two ways:
+
+Option 1:
+
+Open your package.json file in Visual Studio Code.Inside the “devDependencies” object, add the below code and
+Save the file.
+
+`"devDependencies": {`
+    `"karma": "0.3.15"`
+`}`
+
+In your command prompt at your project’s home directory, type the following:
+
+npm install
+
+Option 2:
+
+Open your package.json file in Visual Studio Code.Inside the “devDependencies” object, add the above code
+Save the file.
+
+
 **Run Test:**
 
 Open SpecRunner.html file in browser.
