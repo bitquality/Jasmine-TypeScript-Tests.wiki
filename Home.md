@@ -2,7 +2,7 @@ Welcome to the JasmineTests wiki!
 
 Install Visual Studio Code and open View menu -> Integrated Terminal.
 
-Type npm to check node.js setup
+Type npm to check node.js setup if not install Node.js.Node.js is a lightweight JavaScript engine which Karma and Jasmine both require in order to run.  
 
 **Jasmine setup**:
 
@@ -92,6 +92,8 @@ Add a SpecRunner.html file:
 `<!-- include spec files here... -->`
 
 `<script src="greeter.spec.js"></script>`
+
+
 
 **Run Test:**
 
