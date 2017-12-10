@@ -434,6 +434,8 @@ install gulp and browser-sync locally.
 
 `npm install --save-dev gulp browser-sync`
 
+`npm i -g browser-sync --save`
+
 Next, add a gulpfile.js file to the project, in which you’ll define tasks for compiling TypeScript to JavaScript, as well as watching TypeScript files and recompiling them when there are changes.
 
 `var gulp = require('gulp');`
