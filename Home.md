@@ -439,7 +439,9 @@ install gulp and browser-sync locally.
 Next, add a gulpfile.js file to the project, in which you’ll define tasks for compiling TypeScript to JavaScript, as well as watching TypeScript files and recompiling them when there are changes.
 
 `var gulp = require('gulp');`
+
 `var exec = require('child_process').exec;`
+
 `var browserSync = require('browser-sync');`
  
 `gulp.task('compile', function () {`
@@ -447,8 +449,28 @@ Next, add a gulpfile.js file to the project, in which you’ll define tasks for 
 `});`
  
 `gulp.task('watch', ['compile'], function () {`
-    `return gulp.watch('./src/**/*.ts', ['compile']);`
+    `return gulp.watch('*.ts', ['compile']);`
 `});`
+
+`gulp.task('test', ['watch'], function () {`
+    
+       `var options = {`
+           `port: 3000,`
+           `server: './',`
+           `files: ['./dist/**/*.js',`
+                   `'./dist/**/*.spec.js',`
+                   `'!./dist/**/*.js.map'],`
+           `logFileChanges: true,`
+           `logLevel: 'info',`
+           `logPrefix: 'spec-runner',`
+           `notify: true,`
+           `reloadDelay: 1000,`
+           `startPath: 'SpecRunner.html'`
+       `};`
+    
+       `browserSync(options);`
+
+   `});`
 
 To run either the compile or watch tasks, we can execute them from a Terminal or Command Prompt.  (You can also run tasks in VS Code by pressing Cmd+P, typing “task ” [no quotes] and entering the task name).
 
