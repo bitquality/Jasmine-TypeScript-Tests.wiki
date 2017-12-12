@@ -338,6 +338,12 @@ Make sure you’ve added or modified the following 3 JSON object properties in t
     `splitResults: false`
 `}`
 
+
+Run the .ts file (containing spec) using karma command below:
+
+
+ `karma start karma.conf.js`
+
 **Gulp configuration:**
 
 Create the Gulp configuration that will actually run Karma for us.
