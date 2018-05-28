@@ -8,9 +8,7 @@ Install the latest stable version of TypeScript
 
 `npm install -g typescript`
 
-Create an empty folder in Visual Studio Code .
-
-create tsconfig.jsonfile. In order to do  execute this command in terminal (Ctrl+`to open terminal)
+Create an empty folder in Visual Studio Code .Create tsconfig.jsonfile at root. In order to do  execute this command in terminal (Ctrl+`to open terminal)
 
 `tsc --init`
 
