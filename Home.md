@@ -11,9 +11,12 @@ Install jasmine core:
 `npm install --save-dev jasmine-core`
 
 
-Intellisense for Jasmine:
+Install the latest stable version of TypeScript
 
 `npm install -g typescript`
+
+
+Intellisense for Jasmine:
 
 `npm install --save-dev @types/jasmine`
 
