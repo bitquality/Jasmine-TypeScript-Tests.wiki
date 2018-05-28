@@ -4,14 +4,32 @@ Install Visual Studio Code and open View menu -> Integrated Terminal.
 
 Type npm to check node.js setup if not install Node.js.Node.js is a lightweight JavaScript engine which Karma and Jasmine both require in order to run.  
 
-Install the latest stable version of TypeScript
+Install the latest stable version of TypeScript globally and locally
 
-`npm install -g typescript`
+install TypeScript globally and locally:
+
+`$ npm install -g typescript`
+
+`$ npm install --save-dev typescript`
 
 Create an empty folder in Visual Studio Code .Create tsconfig.jsonfile at root. In order to do  execute this command in terminal (Ctrl+`to open terminal)
 
 `tsc --init`
 
+Create a simple ts file:
+
+`class HelloWorld {`
+	`name: string;`
+	`constructor(name: string){`
+		`this.name = name;`
+	`}`
+	`greet(): void {`
+		`console.log(`Hello, ${this.name}`);`
+	`}`
+`}`
+
+`let greeting = new HelloWorld("Alberta");`
+`greeting.greet();`
 
 **Jasmine setup**:
 
